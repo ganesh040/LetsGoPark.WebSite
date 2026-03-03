@@ -272,15 +272,6 @@ The park data is stored in `src/wwwroot/data/products.json` and is read/written 
 
 ---
 
-## Team
-
-Created by graduate students in Computer Science at **Seattle University**:
-
-- **Ganesh Gudibandi**
-- **Shatakshi Purankar**
-
----
-
 ## License
 
 This project is for educational purposes.
